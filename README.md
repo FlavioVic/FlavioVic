@@ -1,117 +1,22 @@
-# 🧑‍💻 Flávio Victor
+<picture>
+  <source media="(max-width: 700px)" srcset="img/topo-celular.svg">
+  <img src="img/topo.svg" width="100%" alt="Flávio Victor, dev full stack com 2 anos de experiência em web, mobile e back-end.">
+</picture>
 
-**`Desenvolvedor FullStack`**
+Sou dev full stack. Os três projetos abaixo estão no ar, com testes automatizados e CI. Num teste do Agenda Peso, 50 pedidos disputam o mesmo horário e só um entra.
 
-Com mais de 2 anos de experiência versátil, atuando em Front-end, Back-end e Mobile. Atualmente graduando em Tecnologia de Redes de Computadores pelo IFCE.
+<a href="https://www.linkedin.com/in/flaviovictor"><img src="img/linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="mailto:flaviovictor23@gmail.com"><img src="img/gmail.svg" height="42" alt="Gmail: flaviovictor23@gmail.com"></a>
 
-<p align="left">
-    <a href="https://www.linkedin.com/in/flaviovictor"> 
-        <img
-            alt="LinkedIn"  
-            title="Visite meu perfil no LinkedIn" 
-            src="https://custom-icon-badges.demolab.com/badge/LinkedIn-1A66C2?style=for-the-badge&logo=in&logoColor=white" />
-    </a>
+<p align="center">
+<a href="https://dystopia-fv.vercel.app"><img src="img/dystopia.svg" width="276" alt="Dystopia. Loja de peças de PC sem pedido pela metade. Se o pagamento falha, nada é cobrado e a peça volta à venda. Abre o site."></a>
+<a href="https://tracer-frontend-9v53.onrender.com"><img src="img/tracer.svg" width="276" alt="Tracer. Quem divulga um link não sabe o que funciona. O Tracer encurta o link e mostra de onde vem o clique. Tela com dados de exemplo. Abre o site."></a>
+<a href="https://agenda-peso-nine.vercel.app"><img src="img/agenda-peso.svg" width="276" alt="Agenda Peso. Acaba com o formulário solto da agenda. O paciente marca, responde e o nutricionista já chega preparado. Abre o site."></a>
 </p>
 
----
+Código do [Dystopia](https://github.com/FlavioVic/dystopia) e do [Tracer](https://github.com/FlavioVic/tracer).
 
-### 🤖 Linguagens e Tecnologias
-
-
-
-
-<img 
-    align="left" 
-    alt="Django" 
-    title="Django"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
-/>
-<img 
-    align="left" 
-    alt="Flutter" 
-    title="Flutter"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Docker" 
-    title="Docker"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=FlavioVic&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=FlavioVic&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
+<picture>
+  <source media="(max-width: 700px)" srcset="img/tecnologias-celular.svg">
+  <img src="img/tecnologias.svg" width="100%" alt="Tela: TypeScript, React, JavaScript, Next.js, Angular, Tailwind, Vite, Flutter e Dart. Servidor: Java, Spring Boot, Node.js, Python, FastAPI e Django. Ciência e engenharia de dados: Databricks, Power BI, Plotly Dash, BigQuery, Pandas e NumPy. Bancos e filas: PostgreSQL, MySQL, Prisma, Drizzle e RabbitMQ. Nuvem: AWS, Google Cloud, Linux e Docker. Testes e entrega: Git, GitHub Actions, Pytest e Playwright. IA: Claude API e MCP.">
+</picture>

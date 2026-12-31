@@ -18,5 +18,5 @@ Código do [Dystopia](https://github.com/FlavioVic/dystopia) e do [Tracer](https
 
 <picture>
   <source media="(max-width: 700px)" srcset="img/tecnologias-celular.svg">
-  <img src="img/tecnologias.svg" width="100%" alt="Tela: TypeScript, React, JavaScript, Next.js, Angular, Tailwind, Vite, Flutter e Dart. Servidor: Java, Spring Boot, Node.js, Python, FastAPI e Django. Ciência e engenharia de dados: Databricks, Power BI, Plotly Dash, BigQuery, Pandas e NumPy. Bancos e filas: PostgreSQL, MySQL, Prisma, Drizzle e RabbitMQ. Nuvem: AWS, Google Cloud, Linux e Docker. Testes e entrega: Git, GitHub Actions, Pytest e Playwright. IA: Claude API e MCP.">
+  <img src="img/tecnologias.svg" width="100%" alt="Tela: TypeScript, React, JavaScript, Next.js, Angular, Tailwind, Vite, Flutter e Dart. Servidor: Java, Spring Boot, Node.js, Python, FastAPI e Django. Ciência e engenharia de dados: Databricks, Power BI, Plotly Dash, BigQuery, Pandas e NumPy. Bancos e filas: PostgreSQL, MySQL, Prisma, Drizzle e RabbitMQ. Nuvem: Azure, Google Cloud, Linux e Docker. Testes e entrega: Git, GitHub Actions, Pytest e Playwright. IA: Claude API e MCP.">
 </picture>
